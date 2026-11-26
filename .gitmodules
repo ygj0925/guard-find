@@ -13,3 +13,9 @@
 [submodule "guard-find-miniapp"]
 	path = guard-find-miniapp
 	url = https://github.com/ygj0925/guard-find-miniapp.git
+[submodule "ai-assistant"]
+	path = ai-assistant
+	url = https://github.com/ygj0925/ai-assistant.git
+[submodule "ai-assistant-api"]
+	path = ai-assistant-api
+	url = https://github.com/ygj0925/ai-assistant-api.git
