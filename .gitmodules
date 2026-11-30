@@ -19,3 +19,11 @@
 [submodule "ai-assistant-api"]
 	path = ai-assistant-api
 	url = https://github.com/ygj0925/ai-assistant-api.git
+[submodule "base-frontend"]
+	path = base-frontend
+	url = https://github.com/ygj0925/base-frontend.git
+	branch = main
+[submodule "base-backend"]
+	path = base-backend
+	url = https://github.com/ygj0925/base-backend.git
+	branch = main
